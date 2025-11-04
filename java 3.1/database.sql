@@ -1,0 +1,2 @@
+CREATE TABLE Employee(EmpID INT PRIMARY KEY, Name VARCHAR(50), Salary DOUBLE);
+CREATE TABLE Attendance(StudentID INT, Date DATE, Status VARCHAR(10));
